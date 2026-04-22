@@ -1,0 +1,28 @@
+# Qt编译生成文件
+release/
+debug/
+*.exe
+*.dll
+*.o
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+Makefile*
+.qmake.stash
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+build/
+*.autosave
+
+# IDE文件
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS文件
+.DS_Store
+Thumbs.db
